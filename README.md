@@ -60,7 +60,7 @@ book-recommendation/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR-USERNAME/book-recommender-pipeline.git
+   git clone https://github.com/shivankmishra144droid/book-recommender-pipeline.git
    cd book-recommender-pipeline
    ```
 
