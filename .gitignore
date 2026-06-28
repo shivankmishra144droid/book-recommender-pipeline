@@ -1,0 +1,26 @@
+# Dataset files (download locally — do not commit)
+data/*.csv
+
+# Generated artifacts
+output/*
+!output/.gitkeep
+
+# LibSVM exports and mapping files at repo root (legacy)
+*.csv
+*.libsvm
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python environment artifacts
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
